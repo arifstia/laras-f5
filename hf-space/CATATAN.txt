@@ -1,0 +1,37 @@
+STATUS SERVER F5 (per 7 Des 2026)
+
+Space sudah dibuat dan semua berkas sudah diunggah ke:
+  https://huggingface.co/spaces/Arifsepsi10/laras-f5
+
+TAPI belum bisa dinyalakan, karena aturan Hugging Face:
+  1. ZeroGPU (GPU gratis) hanya untuk akun yang umurnya >= 30 hari.
+     Akun Arifsepsi10 dibuat 7 Des 2026, jadi baru bisa 6 Jan 2027.
+     Alternatif: langganan PRO ($9/bulan) -> ZeroGPU langsung aktif.
+  2. Kuota CPU gratis akun ini masih 0, jadi Space pun belum bisa jalan.
+
+--------------------------------------------------------------------------
+SEKARANG PAKAI COLAB (gratis, bisa hari ini)
+--------------------------------------------------------------------------
+Berkas: Laras-F5-Colab.ipynb  (ada di folder ini dan di Download)
+
+1. Buka https://colab.research.google.com
+2. File -> Upload notebook -> pilih Laras-F5-Colab.ipynb
+3. Runtime -> Change runtime type -> T4 GPU
+4. Jalankan sel 1, 2, 3 (tombol play, urut dari atas)
+5. Di akhir sel 3 muncul:  https://xxxxx.gradio.live
+6. Buka aplikasi LarasTTS -> Pengaturan -> "F5 di GPU"
+   tempel alamat itu -> Simpan -> Uji
+
+Sel 3 harus tetap berjalan. Kalau Colab putus, jalankan ulang dan
+tempel alamat baru (alamatnya berubah tiap sesi).
+
+--------------------------------------------------------------------------
+NANTI (6 Jan 2027, atau setelah langganan PRO)
+--------------------------------------------------------------------------
+1. Buka https://huggingface.co/spaces/Arifsepsi10/laras-f5/settings
+2. Hardware -> pilih ZeroGPU -> Save
+3. Tunggu build selesai, lalu di aplikasi pakai alamat tetap:
+      https://arifsepsi10-laras-f5.hf.space
+   (tidak perlu install ulang aplikasi)
+
+Kuota ZeroGPU: gratis 5 menit/hari, PRO 40 menit/hari.
